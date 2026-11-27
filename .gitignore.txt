@@ -1,0 +1,18 @@
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.wdb
+*.wcfg
+*.pb
+*.backup.*
+*.cache/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.sim/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
